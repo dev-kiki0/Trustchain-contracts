@@ -419,3 +419,6 @@ Built with ❤️ by the Trustchain Team | Powered by Stellar Soroban
 
 <!-- handsoff-issue-266 -->
 - #266: Renew persistent dispute case and pending-resolution TTLs on read
+
+<!-- handsoff-issue-267 -->
+- #267: Eliminate redundant double escrow-freeze invocation during dispute filing
