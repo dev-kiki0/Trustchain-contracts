@@ -422,3 +422,6 @@ Built with ❤️ by the Trustchain Team | Powered by Stellar Soroban
 
 <!-- handsoff-issue-267 -->
 - #267: Eliminate redundant double escrow-freeze invocation during dispute filing
+
+<!-- handsoff-issue-268 -->
+- #268: Add peer-rotation cancellations, pending-roster getters, and address validation to dispute governance
