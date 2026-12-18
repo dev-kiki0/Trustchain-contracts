@@ -416,3 +416,6 @@ Built with ❤️ by the Trustchain Team | Powered by Stellar Soroban
 
 <!-- handsoff-issue-75 -->
 - #75: Avoid saturating dispute timestamps and peer timelocks
+
+<!-- handsoff-issue-266 -->
+- #266: Renew persistent dispute case and pending-resolution TTLs on read
