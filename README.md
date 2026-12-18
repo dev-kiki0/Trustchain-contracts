@@ -425,3 +425,6 @@ Built with ❤️ by the Trustchain Team | Powered by Stellar Soroban
 
 <!-- handsoff-issue-268 -->
 - #268: Add peer-rotation cancellations, pending-roster getters, and address validation to dispute governance
+
+<!-- handsoff-issue-269 -->
+- #269: Include verdict share, driver, and reputation delta fields in split and payout dispute events
